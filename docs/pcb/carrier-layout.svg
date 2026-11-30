@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108mm" height="104mm" viewBox="0 0 108 104">
+<rect width="100%" height="100%" fill="#fafafa"/>
+<g transform="translate(14,14)">
+<rect x="0" y="0" width="80" height="60" rx="3" fill="#eef6ee" stroke="#145a28" stroke-width="0.4"/>
+<rect x="6" y="6" width="27" height="27" rx="2" fill="#d2e6ff" stroke="#5a5a5a" stroke-width="0.25"/>
+<text x="19.5" y="20.5" font-family="Arial" font-size="2.6" font-weight="bold" text-anchor="middle" fill="#1e1e1e">OLED 0.96"</text>
+<rect x="48" y="2" width="22.5" height="18" rx="2" fill="#c8ebc8" stroke="#5a5a5a" stroke-width="0.25"/>
+<text x="59.25" y="12.0" font-family="Arial" font-size="2.6" font-weight="bold" text-anchor="middle" fill="#1e1e1e">ESP32-C3 SuperMini</text>
+<rect x="6" y="36" width="32" height="19" rx="2" fill="#ffecc8" stroke="#5a5a5a" stroke-width="0.25"/>
+<text x="22.0" y="46.5" font-family="Arial" font-size="2.6" font-weight="bold" text-anchor="middle" fill="#1e1e1e">Энкодер KY-040</text>
+<rect x="62" y="44" width="12" height="8" rx="2" fill="#f0dcdc" stroke="#5a5a5a" stroke-width="0.25"/>
+<text x="68.0" y="43" font-family="Arial" font-size="2.0" font-weight="bold" text-anchor="middle" fill="#1e1e1e">J1 5V/GND</text>
+<rect x="68" y="24" width="9" height="16" rx="2" fill="#f0dcdc" stroke="#5a5a5a" stroke-width="0.25"/>
+<text x="72.5" y="23" font-family="Arial" font-size="2.0" font-weight="bold" text-anchor="middle" fill="#1e1e1e">J2 Dimmer</text>
+<rect x="42" y="48" width="8" height="8" rx="2" fill="#f0dcdc" stroke="#5a5a5a" stroke-width="0.25"/>
+<text x="46.0" y="47" font-family="Arial" font-size="2.0" font-weight="bold" text-anchor="middle" fill="#1e1e1e">J3 DS1821</text>
+<rect x="44" y="28" width="12" height="6" rx="2" fill="#f0dcdc" stroke="#5a5a5a" stroke-width="0.25"/>
+<text x="50.0" y="27" font-family="Arial" font-size="2.0" font-weight="bold" text-anchor="middle" fill="#1e1e1e">J4 I2C</text>
+<circle cx="5" cy="5" r="1.6" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="75" cy="5" r="1.6" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="5" cy="55" r="1.6" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="75" cy="55" r="1.6" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="22" cy="45.5" r="3.5" fill="none" stroke="#966000" stroke-width="0.25"/>
+<rect x="56" y="1.2" width="6.5" height="2" fill="#282828"/>
+<circle cx="15.69" cy="33" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="18.23" cy="33" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="20.77" cy="33" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="23.31" cy="33" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="50.36" cy="3.38" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="52.9" cy="3.38" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="55.44" cy="3.38" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="57.98" cy="3.38" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="60.519999999999996" cy="3.38" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="63.06" cy="3.38" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="65.6" cy="3.38" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="68.14" cy="3.38" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="50.36" cy="18.62" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="52.9" cy="18.62" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="55.44" cy="18.62" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="57.98" cy="18.62" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="60.519999999999996" cy="18.62" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="63.06" cy="18.62" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="65.6" cy="18.62" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="68.14" cy="18.62" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="38" cy="40.42" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="38" cy="42.96" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="38" cy="45.5" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="38" cy="48.04" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="38" cy="50.58" r="0.85" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="66" cy="48" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="71" cy="48" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="72.5" cy="26.0" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="72.5" cy="28.54" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="72.5" cy="31.08" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="72.5" cy="33.62" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="43.5" cy="52" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="46.04" cy="52" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="48.58" cy="52" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="45.5" cy="31" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="48.04" cy="31" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="50.58" cy="31" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+<circle cx="53.12" cy="31" r="0.7" fill="#3c3c3c" stroke="#000" stroke-width="0.12"/>
+</g>
+<text x="14" y="79" font-family="Arial" font-size="3" font-weight="bold">RegPower2 — несущая плата (эскиз v0.1, вид сверху, мм)</text>
+<text x="14" y="83" font-family="Arial" font-size="2.4" fill="#a00000">Только SELV: 3.3/5 В. 230 В — на отдельном модуле AC Dimmer.</text>
+<text x="14" y="87.5" font-family="Arial" font-size="2.2" fill="#3c3c3c">J1: 1=5V  2=GND</text>
+<text x="14" y="91.1" font-family="Arial" font-size="2.2" fill="#3c3c3c">J2 (dimmer): 1=3V3  2=GND  3=ZC  4=PSM   (сверху вниз)</text>
+<text x="14" y="94.7" font-family="Arial" font-size="2.2" fill="#3c3c3c">J3 (DS1821): 1=GND  2=DQ  3=3V3</text>
+<text x="14" y="98.3" font-family="Arial" font-size="2.2" fill="#3c3c3c">J4 (I2C):    1=3V3  2=GND  3=SDA  4=SCL</text>
+</svg>

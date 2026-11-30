@@ -745,6 +745,58 @@ void handleReboot() {
   reboot_esp32();
 }
 
+// Диагностика zero-cross «на месте»: уровень на пине, фактическое число фронтов
+// за 1 секунду (опрос 10 кГц), счётчики ISR и состояние потери нуля.
+// Позволяет без осциллографа понять, приходит ли сигнал вообще.
+void handleZcDiag() {
+  int level = digitalRead(ZC_PIN);
+  uint32_t edges = 0;
+  int prev = level;
+  unsigned long t0 = millis();
+  while (millis() - t0 < 1000) {
+    int v = digitalRead(ZC_PIN);
+    if (v != prev) {
+      edges++;
+      prev = v;
+    }
+    delayMicroseconds(100);
+  }
+  String json = "{";
+  json += "\"pin\":" + String(ZC_PIN) + ",";
+  json += "\"level\":" + String(level) + ",";
+  json += "\"edges_1s\":" + String(edges) + ",";
+  json += "\"isr_raw\":" + String(zeroCrossRawCount) + ",";
+  json += "\"isr_acc\":" + String(zcAccepted) + ",";
+  json += "\"lost\":" + String(zcLost ? 1 : 0) + ",";
+  json += "\"rescue\":" + String(zcRescueCount) + ",";
+  json += "\"freq\":" + String(networkFrequency, 1) + ",";
+
+  // Поиск сигнала 100 Гц на других выводах (если Z-C воткнут не в тот разъём).
+  // Пины читаем как есть, НЕ меняя pinMode: 0/1 — энкодер (pull-up), 2 — кнопка,
+  // 5 — DS1821, 7/8/9/20/21 — свободные. Так ничего не ломаем.
+  static const uint8_t scanPins[] = {0, 1, 2, 5, 7, 8, 9, 20, 21};
+  json += "\"scan\":{";
+  for (uint8_t i = 0; i < sizeof(scanPins); i++) {
+    uint8_t p = scanPins[i];
+    int pv = digitalRead(p);
+    uint32_t e = 0;
+    unsigned long s0 = millis();
+    while (millis() - s0 < 300) {
+      int v = digitalRead(p);
+      if (v != pv) {
+        e++;
+        pv = v;
+      }
+      delayMicroseconds(100);
+    }
+    if (i) json += ",";
+    json += "\"" + String(p) + "\":" + String(e);
+  }
+  json += "}";
+  json += "}";
+  server.send(200, "application/json", json);
+}
+
 // ─── Публичные функции модуля ───
 
 void web_server_init() {
@@ -753,6 +805,7 @@ void web_server_init() {
   server.on("/api/power", HTTP_POST, handleSetPower);
   server.on("/api/calibration", HTTP_POST, handleSetCalibration);
   server.on("/api/reboot", HTTP_POST, handleReboot);
+  server.on("/api/zc", HTTP_GET, handleZcDiag);
   server.on("/api/log", HTTP_GET, handleLog);
   server.on("/api/log", HTTP_DELETE, handleLogClear);
   server.on("/api/ota", HTTP_POST, handleOtaEnd, handleOtaUpload);
